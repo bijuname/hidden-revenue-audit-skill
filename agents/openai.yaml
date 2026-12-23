@@ -1,0 +1,8 @@
+interface:
+  display_name: The Hidden Revenue Audit, by Biju Nambiar
+  short_description: Find the revenue sitting with first-time buyers who never came back and customers who have gone quiet
+  default_prompt: Use $hidden-revenue-audit to analyse my order export, ask me what you need, then give me my hidden revenue report.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
