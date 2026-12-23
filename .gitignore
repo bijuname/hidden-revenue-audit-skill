@@ -1,0 +1,7 @@
+# Never commit real customer data
+*.csv
+*.xlsx
+*.xls
+out/
+__pycache__/
+.DS_Store
